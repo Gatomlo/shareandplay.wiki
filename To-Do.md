@@ -9,7 +9,7 @@
 # Système de votes
 # Système de messagerie
 # Accueil catalogue
-[ ] pagination (Jpage)
-[ ] animation pagination (lazy load & animate.css)
-[X] ajout "isotope"
-[X] régler le problème de "," dans les genres et les types
+* pagination (Jpage)
+* animation pagination (lazy load & animate.css)
+* ~~ajout "isotope"~~
+* ~~régler le problème de "," dans les genres et les types~~

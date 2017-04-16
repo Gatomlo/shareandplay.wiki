@@ -1,10 +1,12 @@
 # Gestion de profil
 * édition du profil
-# Gestion des prêts
-# Compte utilisateurs (mes jeux)
+# Historique
+* Tableau des historiques
+* système de status ( en attente, en prêt, archivé)
+# Mes jeux
 * édition
-* suppression
-* nouveau
+* ~~suppression~~ + suppression des images
+* ~~nouveau~~ mais propriétaire automatique
 # Système de commentaires
 # Système de votes
 # Système de messagerie

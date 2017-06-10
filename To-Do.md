@@ -4,7 +4,7 @@
 * Tableau des historiques
 * système de status ( en attente, en prêt, archivé)
 # Mes jeux
-* édition
+* ~~édition~~
 * ~~suppression~~ + suppression des images
 * ~~nouveau~~ mais propriétaire automatique
 # Système de commentaires
